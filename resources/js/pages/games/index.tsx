@@ -91,6 +91,7 @@ const visibleGames = games.filter((game) =>
             <section>
                 <div className="gb-list-heading">
                     <h2>Mijn games</h2>
+                    <p>Zichtbaar: {visibleGames.length} van {games.length}</p>
                     <label>Zoek op titel
                     <input value={search} placeholder="Zoek een game..."
                         onChange={(e) => setSearch(e.target.value)} />
